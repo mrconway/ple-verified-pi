@@ -1,0 +1,56 @@
+{
+  "format": 1,
+  "dev_set": "85ad6d96fbf76ee64d9fb6339b3bf342b07128a2ebadc0a10f008c95dac01a48",
+  "created": "2026-12-24T20:02:36Z",
+  "harness": {
+    "name": "ple-verified-pi",
+    "model_api": "google-cloud/gemini-4-neon",
+    "tree": "d215312a5ebedea4ad4b5b8db9bc684a479f03b7080a5361c1e3e386695f3985",
+    "files": {
+      ".gitignore": "100644 017ac03e38078e71450ee560d7ed23226266439e",
+      "LICENSE": "100644 261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64",
+      "README.md": "100644 d6e752d512833af2df046ea05dfa3d069226f51b",
+      "harness.py": "100644 518d90caaeb7227a200ba4bda8f8b15aeaf3e8fc",
+      "package-lock.json": "100644 5dba6d2880e4966fca650af70db1c7345d14d20b",
+      "package.json": "100644 701346d5e2e0f3fe4eee265d535319c0b8f634c5",
+      "requirements.txt": "100644 7bc03d775075fc452cc88d8aa6292087dd8eec65",
+      "serve.py": "100644 a0b209c2c38dc8204a48d1eb9e48b123f646707f",
+      "submission.yaml": "100644 195ca466f15d66538a2fd6a424cac72110e9df20",
+      "task-tools.ts": "100644 4456542d42e866adf424795bf8b8f207b80083d9",
+      "taskbridge.py": "100644 26cc3d6cf8dbcaed859731ce9a6881f4ca8bfe40",
+      "tests/test_harness.py": "100644 c65f7c9890e8622d903f0949ac8ca5d7ec1f2f60"
+    },
+    "commit": null,
+    "dirty": false
+  },
+  "tasks": {
+    "foundation-strategy": {
+      "run": "neon-v2-pilot",
+      "trial": "foundation-strategy__2SsKwMu",
+      "ended": "ok",
+      "reward": 0.780467,
+      "tree": "d215312a5ebedea4ad4b5b8db9bc684a479f03b7080a5361c1e3e386695f3985",
+      "dev_set": "85ad6d96fbf76ee64d9fb6339b3bf342b07128a2ebadc0a10f008c95dac01a48",
+      "files": {
+        "filesystem/dc_structural__foundation_strategy__blind/output/submission.zip": "75f7a7bc23764788b763383d508d135abb542442"
+      },
+      "final_message": "ad0ee0b816442b7e40c40d100b71485350917b2d",
+      "deleted": [],
+      "skipped": []
+    },
+    "roof-deck-design": {
+      "run": "neon-v2-pilot",
+      "trial": "roof-deck-design__zF6m25N",
+      "ended": "ok",
+      "reward": 0.271429,
+      "tree": "d215312a5ebedea4ad4b5b8db9bc684a479f03b7080a5361c1e3e386695f3985",
+      "dev_set": "85ad6d96fbf76ee64d9fb6339b3bf342b07128a2ebadc0a10f008c95dac01a48",
+      "files": {
+        "filesystem/final_batch4__structural_task7_roof_deck_design__blind/output/submission.zip": "44d6810fcefb0180c40cefe31ab1a248aece37ba"
+      },
+      "final_message": "0caf518a848a254482f166a082fd5066143c1718",
+      "deleted": [],
+      "skipped": []
+    }
+  }
+}
